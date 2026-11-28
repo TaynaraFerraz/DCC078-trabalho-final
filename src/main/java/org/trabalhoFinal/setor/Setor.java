@@ -13,6 +13,10 @@ public abstract class Setor {
         this.reservasComPendencia.add(reserva);
     }
 
+    public void removerReservaPendente(Reserva reserva) {
+        this.reservasComPendencia.remove(reserva);
+    }
+
     public boolean verificarReservaComPendencia(Reserva reserva) {
         return this.reservasComPendencia.contains(reserva);
     }

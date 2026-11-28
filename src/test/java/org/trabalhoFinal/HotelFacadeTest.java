@@ -54,4 +54,18 @@ class HotelFacadeTest {
         assertEquals(true, reserva.fazerCheckOut());
         assertEquals(ReservaEstadoCheckOutRealizado.getInstance(), reserva.getEstado());
     }
+
+    @Test
+    void deveRealizarCheckOutAposQuitarPendencia() {
+        Reserva reserva = new Reserva();
+        reserva.setEstado(ReservaEstadoCheckInRealizado.getInstance());
+        Financeiro.getInstancia().addReservaPendente(reserva);
+
+        assertEquals(false, reserva.fazerCheckOut());
+
+        Financeiro.getInstancia().removerReservaPendente(reserva);
+
+        assertEquals(true, reserva.fazerCheckOut());
+        assertEquals(ReservaEstadoCheckOutRealizado.getInstance(), reserva.getEstado());
+    }
 }

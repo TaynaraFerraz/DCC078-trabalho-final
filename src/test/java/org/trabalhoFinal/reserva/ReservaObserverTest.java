@@ -1,7 +1,7 @@
 package org.trabalhoFinal.reserva;
 
 import org.junit.jupiter.api.Test;
-import org.trabalhoFinal.Recepcao;
+import org.trabalhoFinal.setor.Recepcao;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 

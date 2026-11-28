@@ -1,4 +1,4 @@
-package org.trabalhoFinal;
+package org.trabalhoFinal.setor;
 
 import org.trabalhoFinal.reserva.Reserva;
 
