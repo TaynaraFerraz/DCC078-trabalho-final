@@ -6,8 +6,9 @@ import org.trabalhoFinal.reserva.reservaEstado.ReservaEstado;
 import org.trabalhoFinal.reserva.reservaEstado.ReservaEstadoPendente;
 
 import java.util.Date;
+import java.util.Observable;
 
-public class Reserva {
+public class Reserva extends Observable {
 
     private int numero;
     private Hospede hospede;
@@ -98,6 +99,8 @@ public class Reserva {
 
     public void setEstado(ReservaEstado estado) {
         this.estado = estado;
+        setChanged();
+        notifyObservers();
     }
 
     public String getNomeEstado() {
@@ -118,5 +121,13 @@ public class Reserva {
 
     public boolean cancelar() {
         return estado.cancelar(this);
+    }
+
+    @Override
+    public String toString() {
+        return "Reserva{" +
+                "numero=" + numero +
+                ", estado='" + estado.getEstado() + '\'' +
+                '}';
     }
 }
