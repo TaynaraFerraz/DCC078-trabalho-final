@@ -1,4 +1,4 @@
-package org.trabalhoFinal;
+package org.trabalhoFinal.quarto;
 
 public class QuartoFactory {
 
@@ -6,7 +6,7 @@ public class QuartoFactory {
         Class classe = null;
         Object objeto = null;
         try {
-            classe = Class.forName("org.trabalhoFinal.Quarto" + tipo);
+            classe = Class.forName("org.trabalhoFinal.quarto.Quarto" + tipo);
             objeto = classe.newInstance();
         } catch (Exception ex) {
             throw new IllegalArgumentException("Quarto inexistente");

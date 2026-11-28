@@ -1,7 +1,15 @@
 package org.trabalhoFinal.reserva;
 
 import org.junit.jupiter.api.Test;
-import org.trabalhoFinal.*;
+import org.trabalhoFinal.ConfiguracaoHotel;
+import org.trabalhoFinal.Hospede;
+import org.trabalhoFinal.hospedagem.CafeDaManha;
+import org.trabalhoFinal.hospedagem.HospedagemBasica;
+import org.trabalhoFinal.hospedagem.IHospedagem;
+import org.trabalhoFinal.hospedagem.Spa;
+import org.trabalhoFinal.quarto.IQuarto;
+import org.trabalhoFinal.quarto.QuartoFactory;
+import org.trabalhoFinal.quarto.QuartoStandard;
 
 import java.util.Date;
 

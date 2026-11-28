@@ -1,6 +1,8 @@
 package org.trabalhoFinal;
 
 import org.junit.jupiter.api.Test;
+import org.trabalhoFinal.hospedagem.*;
+import org.trabalhoFinal.quarto.*;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 

@@ -1,6 +1,8 @@
 package org.trabalhoFinal;
 
 import org.junit.jupiter.api.Test;
+import org.trabalhoFinal.quarto.IQuarto;
+import org.trabalhoFinal.quarto.QuartoFactory;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;

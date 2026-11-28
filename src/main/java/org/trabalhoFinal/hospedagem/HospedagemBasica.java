@@ -1,4 +1,6 @@
-package org.trabalhoFinal;
+package org.trabalhoFinal.hospedagem;
+
+import org.trabalhoFinal.quarto.IQuarto;
 
 public class HospedagemBasica implements IHospedagem {
 

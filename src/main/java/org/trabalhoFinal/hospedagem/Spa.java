@@ -1,4 +1,4 @@
-package org.trabalhoFinal;
+package org.trabalhoFinal.hospedagem;
 
 public class Spa extends HospedagemDecorator {
 

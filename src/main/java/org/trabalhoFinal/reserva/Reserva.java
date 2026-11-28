@@ -1,7 +1,7 @@
 package org.trabalhoFinal.reserva;
 
 import org.trabalhoFinal.Hospede;
-import org.trabalhoFinal.IHospedagem;
+import org.trabalhoFinal.hospedagem.IHospedagem;
 import org.trabalhoFinal.reserva.reservaEstado.ReservaEstado;
 import org.trabalhoFinal.reserva.reservaEstado.ReservaEstadoPendente;
 

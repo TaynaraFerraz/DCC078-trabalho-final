@@ -1,4 +1,4 @@
-package org.trabalhoFinal;
+package org.trabalhoFinal.quarto;
 
 public class QuartoLuxo implements IQuarto {
 
