@@ -10,7 +10,7 @@ Gustavo Ribeiro -
 **Objetivo:**   \
 Implementar o máximo possível de padrões de projeto GoF em uma aplicação para uma hospedaria.
 
-**Padrões usados:** 
+**Padrões usados:** //TODO: adicionar classes em que cada padrao foi usado
 - Singleton
 - FactoryMethod
 - Builder
@@ -23,6 +23,10 @@ Implementar o máximo possível de padrões de projeto GoF em uma aplicação pa
 - Composite
 - Command
 - Chain of Resposability
+
+**Fluxo** //TODO: adicionar fluxo que integra os padroes
+
+**Diagrama de classes da aplicação** //TODO: adicionar diagrama de classes da aplicacao inteira quando finalizada
 
 ## Padrão State
 
