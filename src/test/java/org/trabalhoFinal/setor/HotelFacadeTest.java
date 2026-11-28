@@ -1,12 +1,9 @@
-package org.trabalhoFinal;
+package org.trabalhoFinal.setor;
 
 import org.junit.jupiter.api.Test;
 import org.trabalhoFinal.reserva.Reserva;
 import org.trabalhoFinal.reserva.reservaEstado.ReservaEstadoCheckInRealizado;
 import org.trabalhoFinal.reserva.reservaEstado.ReservaEstadoCheckOutRealizado;
-import org.trabalhoFinal.setor.Financeiro;
-import org.trabalhoFinal.setor.Lavanderia;
-import org.trabalhoFinal.setor.Restaurante;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
