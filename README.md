@@ -14,5 +14,5 @@ Implementar o máximo possível de padrões de projeto GoF em uma aplicação pa
 
 Diagrama de Classes:
 
-Diagrama de Estados:
+Diagrama de Estados:  \
 <img width="836" height="249" alt="image" src="https://github.com/user-attachments/assets/3852830c-3f65-471c-9dc0-d743b5a17dee" />
