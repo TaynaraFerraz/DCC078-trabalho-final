@@ -32,9 +32,11 @@ Diagrama de Classes:  \
 <img width="828" height="324" alt="image" src="https://github.com/user-attachments/assets/ac01f40e-4fd4-4de3-9938-5bd9f45a3dfd" />
 
 
-## Padrão
+## Padrão Command
 
-Diagrama de Classes:
+Diagrama de Classes:  \
+<img width="1051" height="468" alt="image" src="https://github.com/user-attachments/assets/d559ec9a-11dc-4c34-8184-33dd1e7b20e7" />
+
 
 ## Padrão
 
