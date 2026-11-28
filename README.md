@@ -10,6 +10,20 @@ Gustavo Ribeiro -
 **Objetivo:**   \
 Implementar o máximo possível de padrões de projeto GoF em uma aplicação para uma hospedaria.
 
+**Padrões usados:** 
+- Singleton
+- FactoryMethod
+- Builder
+- State
+- Decorator
+- Strategy
+- Observer
+- Facade
+- Adapter
+- Composite
+- Command
+- Chain of Resposability
+
 ## Padrão State
 
 Diagrama de Classes:  \
