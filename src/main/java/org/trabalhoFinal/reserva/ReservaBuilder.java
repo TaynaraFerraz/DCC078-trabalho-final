@@ -1,4 +1,8 @@
-package org.trabalhoFinal;
+package org.trabalhoFinal.reserva;
+
+import org.trabalhoFinal.ConfiguracaoHotel;
+import org.trabalhoFinal.Hospede;
+import org.trabalhoFinal.IHospedagem;
 
 import java.util.Date;
 

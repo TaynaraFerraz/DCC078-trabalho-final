@@ -1,4 +1,9 @@
-package org.trabalhoFinal;
+package org.trabalhoFinal.reserva;
+
+import org.trabalhoFinal.Hospede;
+import org.trabalhoFinal.IHospedagem;
+import org.trabalhoFinal.reserva.reservaEstado.ReservaEstado;
+import org.trabalhoFinal.reserva.reservaEstado.ReservaEstadoPendente;
 
 import java.util.Date;
 
@@ -13,11 +18,15 @@ public class Reserva {
     private Date dataCheckOut;
     private String observacoes;
 
+    private ReservaEstado estado;
+
     public Reserva() {
         this.numero = 0;
         this.hospede = null;
+        this.estado = ReservaEstadoPendente.getInstance();
     }
 
+    // getters e setters
     public int getNumero() {
         return numero;
     }
@@ -80,5 +89,34 @@ public class Reserva {
 
     public void setObservacoes(String observacoes) {
         this.observacoes = observacoes;
+    }
+
+    // metodos do state
+    public ReservaEstado getEstado() {
+        return estado;
+    }
+
+    public void setEstado(ReservaEstado estado) {
+        this.estado = estado;
+    }
+
+    public String getNomeEstado() {
+        return estado.getEstado();
+    }
+
+    public boolean confirmar() {
+        return estado.confirmar(this);
+    }
+
+    public boolean fazerCheckIn() {
+        return estado.fazerCheckIn(this);
+    }
+
+    public boolean fazerCheckOut() {
+        return estado.fazerCheckOut(this);
+    }
+
+    public boolean cancelar() {
+        return estado.cancelar(this);
     }
 }

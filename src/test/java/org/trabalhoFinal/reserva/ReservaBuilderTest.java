@@ -1,9 +1,10 @@
-package trabalhoFinal;
+package org.trabalhoFinal.reserva;
 
 import org.junit.jupiter.api.Test;
 import org.trabalhoFinal.*;
 
 import java.util.Date;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 class ReservaBuilderTest {

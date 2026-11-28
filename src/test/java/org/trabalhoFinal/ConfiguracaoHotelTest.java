@@ -1,9 +1,9 @@
-package trabalhoFinal;
+package org.trabalhoFinal;
 
 import org.junit.jupiter.api.Test;
-import org.trabalhoFinal.ConfiguracaoHotel;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertSame;
 
 class ConfiguracaoHotelTest {
 
