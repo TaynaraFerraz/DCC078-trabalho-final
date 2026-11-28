@@ -6,10 +6,7 @@ public class ReservaEstadoCheckInRealizado extends ReservaEstado {
 
     private ReservaEstadoCheckInRealizado() {};
     private static ReservaEstadoCheckInRealizado instance = new ReservaEstadoCheckInRealizado();
-
-    public static ReservaEstadoCheckInRealizado getInstance() {
-        return instance;
-    }
+    public static ReservaEstadoCheckInRealizado getInstance() { return instance; }
 
     public String getEstado() {
         return "Check-in realizado";

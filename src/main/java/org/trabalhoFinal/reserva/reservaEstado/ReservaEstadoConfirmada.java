@@ -6,9 +6,7 @@ public class ReservaEstadoConfirmada extends ReservaEstado {
 
     private ReservaEstadoConfirmada() {}
     private static ReservaEstadoConfirmada instance = new ReservaEstadoConfirmada();
-    public static ReservaEstadoConfirmada getInstance() {
-        return instance;
-    }
+    public static ReservaEstadoConfirmada getInstance() { return instance; }
 
     public String getEstado() {
         return "Confirmada";

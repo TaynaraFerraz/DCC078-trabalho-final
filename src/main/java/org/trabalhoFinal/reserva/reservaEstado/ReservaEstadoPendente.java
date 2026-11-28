@@ -4,15 +4,9 @@ import org.trabalhoFinal.reserva.Reserva;
 
 public class ReservaEstadoPendente extends ReservaEstado {
 
+    private ReservaEstadoPendente() {}
     private static ReservaEstadoPendente instance = new ReservaEstadoPendente();
-
-    ;
-    private ReservaEstadoPendente() {
-    }
-
-    public static ReservaEstadoPendente getInstance() {
-        return instance;
-    }
+    public static ReservaEstadoPendente getInstance() { return instance; }
 
     public String getEstado() {
         return "Pendente";
