@@ -17,7 +17,8 @@ Diagrama de Classes:  \
 
 
 Diagrama de Estados:  \
-<img width="836" height="249" alt="image" src="https://github.com/user-attachments/assets/3852830c-3f65-471c-9dc0-d743b5a17dee" />
+<img width="837" height="254" alt="image" src="https://github.com/user-attachments/assets/51c15265-9798-43c7-9d68-0c7df6e7d990" />
+
 
 ## Padrão Observer
 
@@ -25,9 +26,11 @@ Diagrama de Classes:  \
 <img width="2250" height="1000" alt="image" src="https://github.com/user-attachments/assets/50fd1a29-9820-4f7b-baf9-11b7ed4a568a" />
 
 
-## Padrão
+## Padrão Facade
 
-Diagrama de Classes:
+Diagrama de Classes:  \
+<img width="828" height="324" alt="image" src="https://github.com/user-attachments/assets/ac01f40e-4fd4-4de3-9938-5bd9f45a3dfd" />
+
 
 ## Padrão
 
