@@ -2,12 +2,13 @@
 
 ## DCC078 - Aspectos Avançados em Engenharia de Software
 
-**Integrantes:** 
-Lucas Gonçalves Rocha - 202265187C
-Taynara Ferraz - 
+**Integrantes:**  \
+Lucas Gonçalves Rocha - 202265187C  \
+Taynara Ferraz -   \
 Gustavo Ribeiro - 
 
-**Objetivo:** implementar o máximo possível de padrões de projeto GoF em uma aplicação para uma hospedaria.
+**Objetivo:**   \
+Implementar o máximo possível de padrões de projeto GoF em uma aplicação para uma hospedaria.
 
 ## Padrão State
 
