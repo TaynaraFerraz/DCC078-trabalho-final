@@ -2,6 +2,7 @@ package org.trabalhoFinal.reserva;
 
 import org.trabalhoFinal.Hospede;
 import org.trabalhoFinal.hospedagem.IHospedagem;
+import org.trabalhoFinal.preco.EstrategiaPreco;
 import org.trabalhoFinal.reserva.reservaEstado.ReservaEstado;
 import org.trabalhoFinal.reserva.reservaEstado.ReservaEstadoPendente;
 
@@ -18,6 +19,7 @@ public class Reserva extends Observable {
     private Date dataCheckIn;
     private Date dataCheckOut;
     private String observacoes;
+    private EstrategiaPreco estrategiaPreco;
 
     private ReservaEstado estado;
 
@@ -90,6 +92,22 @@ public class Reserva extends Observable {
 
     public void setObservacoes(String observacoes) {
         this.observacoes = observacoes;
+    }
+
+    public EstrategiaPreco getEstrategiaPreco() {
+        return estrategiaPreco;
+    }
+
+    public void setEstrategiaPreco(EstrategiaPreco estrategiaPreco) {
+        this.estrategiaPreco = estrategiaPreco;
+    }
+
+    public double getValorTotal() {
+        double custo = hospedagem.getCusto();
+        if (estrategiaPreco == null) {
+            return custo;
+        }
+        return estrategiaPreco.calcular(custo, this);
     }
 
     // metodos do state
