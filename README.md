@@ -5,7 +5,7 @@
 **Integrantes:**  \
 Lucas Gonçalves Rocha - 202265187C  \
 Taynara Ferraz -   \
-Gustavo Ribeiro - 
+Gustavo Ribeiro - 202065039C
 
 **Objetivo:**   \
 Implementar o máximo possível de padrões de projeto GoF em uma aplicação para uma hospedaria.
@@ -56,6 +56,22 @@ Diagrama de Classes:  \
 <img width="1051" height="468" alt="image" src="https://github.com/user-attachments/assets/d559ec9a-11dc-4c34-8184-33dd1e7b20e7" />
 
 
-## Padrão
+## Padrão Strategy
 
-Diagrama de Classes:
+Diagrama de Classes:  \
+<img alt="Padrão Strategy" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_strategy.png">
+
+## Padrão Chain of Responsibility
+
+Diagrama de Classes:  \
+<img alt="Padrão Chain of Responsibility" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_chain.png">
+
+## Padrão Adapter
+
+Diagrama de Classes:  \
+<img alt="Padrão Adapter" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_adapter.png">
+
+## Padrão Composite
+
+Diagrama de Classes:  \
+<img alt="Padrão Composite" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_composite.png">
