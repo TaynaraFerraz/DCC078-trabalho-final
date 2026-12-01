@@ -3,9 +3,10 @@
 ## DCC078 - Aspectos Avançados em Engenharia de Software
 
 **Integrantes:**  \
+Gustavo Ribeiro Martins- 202065039C  \
 Lucas Gonçalves Rocha - 202265187C  \
-Taynara Ferraz -   \
-Gustavo Ribeiro - 202065039C
+Taynara Carlos Ferraz - 202365571C
+
 
 **Objetivo:**   \
 Implementar o máximo possível de padrões de projeto GoF em uma aplicação para uma hospedaria, aplicando cada padrão a um problema real do ciclo de uma hospedagem: da escolha do quarto ao check-out.
