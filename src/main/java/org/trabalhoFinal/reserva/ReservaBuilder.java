@@ -3,6 +3,7 @@ package org.trabalhoFinal.reserva;
 import org.trabalhoFinal.ConfiguracaoHotel;
 import org.trabalhoFinal.Hospede;
 import org.trabalhoFinal.hospedagem.IHospedagem;
+import org.trabalhoFinal.preco.EstrategiaPreco;
 
 import java.util.Date;
 
@@ -64,6 +65,11 @@ public class ReservaBuilder {
 
     public ReservaBuilder setObservacoes(String observacoes) {
         reserva.setObservacoes(observacoes);
+        return this;
+    }
+
+    public ReservaBuilder setEstrategiaPreco(EstrategiaPreco estrategiaPreco) {
+        reserva.setEstrategiaPreco(estrategiaPreco);
         return this;
     }
 }
