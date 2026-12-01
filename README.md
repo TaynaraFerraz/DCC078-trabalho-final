@@ -37,45 +37,64 @@ Implementar o máximo possível de padrões de projeto GoF em uma aplicação pa
 10. **Check-out:** antes de liberar a saída, a `HotelFacade` consulta `Financeiro`, `Restaurante` e `Lavanderia` (**Facade**). Havendo pendência, o check-out é recusado e a reserva continua em `Check-in realizado`.
 **Diagrama de classes da aplicação** //TODO: adicionar diagrama de classes da aplicacao inteira quando finalizada
 
+**Diagrama de classes da aplicação:**  \
+<img width="3900" height="2430" alt="image" src="https://github.com/user-attachments/assets/3861d341-7c85-4993-a32c-2d7ab1a6eda3" />
+
+
+## Padrão Singleton
+
+Diagrama de Classes:  \
+<img width="600" alt="Padrão Singleton" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_singleton.png">
+
+## Padrão Factory Method
+
+Diagrama de Classes:  \
+<img width="830" alt="Padrão Factory Method" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_factory.png">
+
+## Padrão Builder
+
+Diagrama de Classes:  \
+<img width="830" alt="Padrão Builder" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_builder.png">
+
 ## Padrão State
 
 Diagrama de Classes:  \
 <img width="3750" height="1175" alt="image" src="https://github.com/user-attachments/assets/f3dbbbf1-461e-4014-a2b7-f5dbf89d5f7b" />
 
-
 Diagrama de Estados:  \
 <img width="837" height="254" alt="image" src="https://github.com/user-attachments/assets/51c15265-9798-43c7-9d68-0c7df6e7d990" />
 
-
-## Padrão Observer
-
-Diagrama de Classes:  \
-<img width="2250" height="1000" alt="image" src="https://github.com/user-attachments/assets/50fd1a29-9820-4f7b-baf9-11b7ed4a568a" />
-
-
-## Padrão Facade
+## Padrão Decorator
 
 Diagrama de Classes:  \
-<img width="828" height="324" alt="image" src="https://github.com/user-attachments/assets/ac01f40e-4fd4-4de3-9938-5bd9f45a3dfd" />
-
-
-## Padrão Command
-
-Diagrama de Classes:  \
-<img width="1051" height="468" alt="image" src="https://github.com/user-attachments/assets/d559ec9a-11dc-4c34-8184-33dd1e7b20e7" />
-
+<img width="830" alt="Padrão Decorator" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_decorator.png">
 
 ## Padrão Strategy
 
 Diagrama de Classes:  \
 <img alt="Padrão Strategy" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_strategy.png">
 
-## Padrão Chain of Responsibility
+## Padrão Observer
 
 Diagrama de Classes:  \
-<img alt="Padrão Chain of Responsibility" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_chain.png">
+<img width="2250" height="1000" alt="image" src="https://github.com/user-attachments/assets/50fd1a29-9820-4f7b-baf9-11b7ed4a568a" />
+
+## Padrão Facade
+
+Diagrama de Classes:  \
+<img width="828" height="324" alt="image" src="https://github.com/user-attachments/assets/ac01f40e-4fd4-4de3-9938-5bd9f45a3dfd" />
 
 ## Padrão Adapter
 
 Diagrama de Classes:  \
 <img alt="Padrão Adapter" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_adapter.png">
+
+## Padrão Command
+
+Diagrama de Classes:  \
+<img width="1051" height="468" alt="image" src="https://github.com/user-attachments/assets/d559ec9a-11dc-4c34-8184-33dd1e7b20e7" />
+
+## Padrão Chain of Responsibility
+
+Diagrama de Classes:  \
+<img alt="Padrão Chain of Responsibility" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_chain.png">
