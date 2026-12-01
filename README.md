@@ -20,7 +20,6 @@ Implementar o máximo possível de padrões de projeto GoF em uma aplicação pa
 - Observer
 - Facade
 - Adapter
-- Composite
 - Command
 - Chain of Resposability
 
@@ -70,8 +69,3 @@ Diagrama de Classes:  \
 
 Diagrama de Classes:  \
 <img alt="Padrão Adapter" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_adapter.png">
-
-## Padrão Composite
-
-Diagrama de Classes:  \
-<img alt="Padrão Composite" src="src/main/java/org/trabalhoFinal/docs/diagramaPadroes/diagrama_classes_composite.png">
