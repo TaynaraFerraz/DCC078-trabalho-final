@@ -8,23 +8,33 @@ Taynara Ferraz -   \
 Gustavo Ribeiro - 202065039C
 
 **Objetivo:**   \
-Implementar o máximo possível de padrões de projeto GoF em uma aplicação para uma hospedaria.
+Implementar o máximo possível de padrões de projeto GoF em uma aplicação para uma hospedaria, aplicando cada padrão a um problema real do ciclo de uma hospedagem: da escolha do quarto ao check-out.
 
-**Padrões usados:** //TODO: adicionar classes em que cada padrao foi usado
-- Singleton
-- FactoryMethod
-- Builder
-- State
-- Decorator
-- Strategy
-- Observer
-- Facade
-- Adapter
-- Command
-- Chain of Resposability
+**Padrões usados:**
+- **Singleton:** `ConfiguracaoHotel` (também nos estados do State e nos setores `Financeiro`, `Restaurante` e `Lavanderia`)
+- **Factory Method:** `QuartoFactory` → `QuartoStandard`, `QuartoLuxo`, `QuartoFamilia`, `QuartoChale`
+- **Builder:** `ReservaBuilder` → `Reserva`
+- **State:** `Reserva`, `ReservaEstado` → `ReservaEstadoPendente`, `ReservaEstadoConfirmada`, `ReservaEstadoCheckInRealizado`, `ReservaEstadoCheckOutRealizado`, `ReservaEstadoCancelada`
+- **Decorator:** `IHospedagem`, `HospedagemBasica`, `HospedagemDecorator` → `CafeDaManha`, `Spa`, `LateCheckout`
+- **Strategy:** `EstrategiaPreco` → `AltaTemporada`, `BaixaTemporada`, `DescontoFidelidade`
+- **Observer:** `Reserva` (observável), `Recepcao` (observador)
+- **Facade:** `HotelFacade`, `Setor` → `Financeiro`, `Restaurante`, `Lavanderia`
+- **Adapter:** `GatewayPagamento` → `PixAdapter` (`ApiPix`), `CartaoAdapter` (`OperadoraCartao`)
+- **Command:** `Tarefa`, `SolicitarServicoTarefa`, `CancelarServicoTarefa`, `ServicoQuarto`, `CentralServicos`
+- **Chain of Responsibility:** `AprovadorDesconto` → `Atendente`, `Gerente`, `Diretor`
 
-**Fluxo** //TODO: adicionar fluxo que integra os padroes
+**Fluxo:**
 
+1. **Quarto:** o quarto é criado pela `QuartoFactory` (**Factory Method**), que decide o tipo: Standard, Luxo, Família ou Chalé.
+2. **Hospedagem:** o quarto vira uma `HospedagemBasica`, que pode receber serviços extras empilhados, como `CafeDaManha`, `Spa` e `LateCheckout` (**Decorator**). Cada extra soma seu valor ao custo.
+3. **Criação da reserva:** o `ReservaBuilder` monta a `Reserva` passo a passo e valida os dados obrigatórios (**Builder**). O usuário que fez a reserva vem da `ConfiguracaoHotel` (**Singleton**).
+4. **Preço:** o valor total aplica uma estratégia de preço sobre o custo da hospedagem: `AltaTemporada`, `BaixaTemporada` ou `DescontoFidelidade` (**Strategy**).
+5. **Desconto extra:** um desconto pedido pelo hóspede sobe pela cadeia `Atendente` → `Gerente` → `Diretor` até alguém com alçada aprovar (**Chain of Responsibility**).
+6. **Ciclo de vida:** a reserva nasce `Pendente` e passa por `Confirmada`, `Check-in realizado` e `Check-out realizado`, ou vai para `Cancelada`. Cada estado define quais ações aceita (**State**).
+7. **Notificação:** cada mudança de estado avisa automaticamente a `Recepcao` (**Observer**).
+8. **Durante a estadia:** os pedidos de serviço de quarto viram tarefas executadas pela `CentralServicos`, que guarda o histórico e permite desfazer a última (**Command**).
+9. **Pagamento:** o valor é pago por Pix ou cartão através de `GatewayPagamento`, que adapta as APIs externas `ApiPix` e `OperadoraCartao` (**Adapter**).
+10. **Check-out:** antes de liberar a saída, a `HotelFacade` consulta `Financeiro`, `Restaurante` e `Lavanderia` (**Facade**). Havendo pendência, o check-out é recusado e a reserva continua em `Check-in realizado`.
 **Diagrama de classes da aplicação** //TODO: adicionar diagrama de classes da aplicacao inteira quando finalizada
 
 ## Padrão State
